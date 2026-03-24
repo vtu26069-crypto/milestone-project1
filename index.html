@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Responsive E-Commerce</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>MyShop</h1>
+  <div class="cart-icon">
+    🛒 Cart (<span id="cart-count">0</span>)
+  </div>
+</header>
+
+<section class="products" id="product-list"></section>
+
+<section class="cart-section">
+  <h2>Your Cart</h2>
+  <ul id="cart-items"></ul>
+  <h3>Total: ₹<span id="total-price">0</span></h3>
+  
+  <button onclick="clearCart()">Clear Cart</button>
+  <button onclick="generateBill()">Checkout</button>
+</section>
+
+<!-- BILL MODAL -->
+<div id="bill-modal" class="modal">
+  <div class="modal-content">
+    <h2>🧾 Invoice</h2>
+    <div id="bill-content"></div>
+    <button onclick="printBill()">Print Bill</button>
+    <button onclick="closeBill()">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
